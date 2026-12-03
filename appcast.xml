@@ -4,5 +4,13 @@
     <title>Blitztext Updates</title>
     <link>https://blitztext.axxsys-software.de/appcast.xml</link>
     <description>Blitztext Pro update feed</description>
+    <item>
+      <title>Blitztext 0.2.0</title>
+      <sparkle:version>142</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <pubDate>Thu, 03 Dec 2026 12:48:33 +0000</pubDate>
+      <sparkle:releaseNotesLink>https://github.com/2000teddy/blitztext-web/releases/tag/v0.2.0</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/2000teddy/blitztext-web/releases/download/v0.2.0/Blitztext-0.2.0.142.dmg"  type="application/octet-stream" sparkle:sha256="878a2d2b45641e0ddb8a58e3ac6d83e77268a6cf43a81bc01d98664a46a12a26" sparkle:edSignature="kjTvRzzUbsUNKwIiIv9IDuzVeXzUW9AoO2LgvPDAMDycz74c42v5E1Vj0AqpkDXNY97QDcO6fdHqO3bOXG3kBg==" length="7311034" />
+    </item>
   </channel>
 </rss>
